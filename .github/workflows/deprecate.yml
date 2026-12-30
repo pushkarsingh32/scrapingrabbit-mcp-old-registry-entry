@@ -28,4 +28,4 @@ jobs:
             --certificate-oidc-issuer "https://token.actions.githubusercontent.com" "$archive"
           tar xzf "$archive" mcp-publisher
       - run: ./mcp-publisher login github-oidc
-      - run: ./mcp-publisher status --status deprecated --all-versions --message "$MESSAGE" "$OLD"
+      - run: echo y | ./mcp-publisher status --status deprecated --all-versions --message "$MESSAGE" "$OLD"
